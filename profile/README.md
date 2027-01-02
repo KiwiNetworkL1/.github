@@ -28,6 +28,8 @@ To check the result, compare `event.args` and `event.output` in the raw blocks [
 
 ## Explore the public Devnet
 
+Dimitri Kaimakliotis is the developer responsible for operating Kiwi Network’s public Devnet.
+
 - [Trace a signed transfer in Postman](https://www.postman.com/kaimakliotis59-2787242/kiwi-network-layer-1-blockchain-devnet-api/collection/52800099-52109a3e-000f-4790-9b92-acb9b45e2011) and check the fee against the balance changes.
 - [Inspect a PoQC 5/7 payment](https://scan.kiwinetwork.org/?network=devnet&lang=en#/fast57/b362cbd75ff66aaf7f03a4076c046a46855b4a59ff66afd28be459186b618a44) to see how a recipient spends 6 of 10 test KIWI before the next block. One operator currently manages the seven guardian keys on Devnet.
 - [Explore native payments](https://docs.kiwinetwork.org/?lang=en#/payments), shared invoices and scheduled transfers.
